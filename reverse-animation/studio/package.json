@@ -1,0 +1,17 @@
+{
+  "name": "reverse-animation-studio",
+  "private": true,
+  "author": "Shiro Nimo",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "check": "tsc --noEmit", "stills": "node make.mjs stills", "render": "node make.mjs render" },
+  "dependencies": {
+    "@remotion/bundler": "4.0.530",
+    "@remotion/renderer": "4.0.530",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.530",
+    "three": "0.187.0"
+  },
+  "devDependencies": { "@types/react": "19.0.0", "@types/three": "0.187.0", "typescript": "5.8.2" }
+}

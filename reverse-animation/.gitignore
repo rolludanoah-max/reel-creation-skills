@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+learned/*
+!learned/.gitkeep
+root.txt
+.DS_Store

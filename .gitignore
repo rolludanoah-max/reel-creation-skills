@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+keys.env
+.env
+settings.json
+settings.local.json
+snx_config.json
+root.txt
+# clone of the toolkit, see README
+/town-story-engine/

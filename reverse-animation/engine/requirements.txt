@@ -1,0 +1,17 @@
+# uv venv --python 3.12 .venv
+# uv pip install -r engine/requirements.txt --torch-backend cpu
+# uv pip install --no-deps rapidocr_onnxruntime     (its OpenCV pin clashes with the headless build)
+demucs
+faster-whisper
+numpy
+onnxruntime
+opencv-python-headless
+pillow
+pyclipper
+pyyaml
+scipy
+shapely
+six
+torch
+transformers
+yt-dlp
