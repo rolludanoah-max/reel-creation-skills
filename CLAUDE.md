@@ -22,8 +22,21 @@ After they answer, load these with the Skill tool before starting:
 - `roblox-short` uses neither Studio nor Blender. Use it only when the user names it.
 - Changes to a reel that already exists stay in the tool that made it: don't ask again.
 
-## Then follow
+## For every reel: all five reel skills
 
-- `REEL-STYLE-GUIDE.md`: **the story loop at the top is the base every reel must follow** (stakes, big question, head fake, re-hook). Check the script against it before planning shots. The rest covers pacing, reactions, captions and effects
-- `reel-ideas/README.md`: when the reel is one of the saved ideas
-- `AUDIO-SPECS.md`: narrator voices and music
+Writing a script and producing a film both need **all five**, every time, not only the one that seems to fit. They load with this file:
+
+- Writing: @.claude/skills/reel-writing/SKILL.md
+- Fight scenes and animation: @.claude/skills/reel-fights-and-animation/SKILL.md
+- Camera, pacing and look: @.claude/skills/reel-camera-and-look/SKILL.md
+- Voice and sound: @.claude/skills/reel-voice-and-sound/SKILL.md
+- Video specs and captions: @.claude/skills/reel-video-specs/SKILL.md
+- Narrator voices and music: @AUDIO-SPECS.md
+
+If the full text of any of these is not in front of you, read the file before going on. This includes subagents that write or build part of a reel: tell them to read all of these files.
+
+1. **Before writing or changing a script:** use all five. The story loop in `reel-writing` is the base every reel must follow.
+2. **Before planning shots:** the script passes the script check in `reel-writing`.
+3. **Before the final render:** go through the final check in each of the five.
+
+Also read `reel-ideas/README.md` when the reel is one of the saved ideas. `REEL-STYLE-GUIDE.md` is the front page: which section is where, and which reels the rules come from.
