@@ -24,6 +24,6 @@ After they answer, load these with the Skill tool before starting:
 
 ## Then follow
 
-- `REEL-STYLE-GUIDE.md`: pacing, reactions, captions
+- `REEL-STYLE-GUIDE.md`: **the story loop at the top is the base every reel must follow** (stakes, big question, head fake, re-hook). Check the script against it before planning shots. The rest covers pacing, reactions, captions and effects
 - `reel-ideas/README.md`: when the reel is one of the saved ideas
 - `AUDIO-SPECS.md`: narrator voices and music

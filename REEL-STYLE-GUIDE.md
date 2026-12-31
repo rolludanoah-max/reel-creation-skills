@@ -10,6 +10,43 @@ Copy the technique only, never their characters, lines, music or footage.
 
 Numbers marked *measured* come from those reels. Numbers marked *target* are suggestions for ours. The three reels differ in story and channel, so their likes don't show which style works better.
 
+## The base: the story loop (required for every reel)
+
+Every reel is built on these four steps. Get them right in the script before planning a single shot. Sections 1 to 12 are choices about how to show the story. This one is not optional.
+
+| Step | What the script must do | Example |
+|---|---|---|
+| **1. Stakes** | Give us someone to root for, something they could lose, and a reason it matters now. Small is fine if it is personal | Soul Crystal: Kian wants a house that doesn't leak |
+| **2. Big question** | Tell just enough that viewers ask a question themselves | "So why were all seven gods begging him not to kill them again?" |
+| **3. Head fake** | Lead them to expect A, then show B | "I heard a crack. I checked the egg. It was the mountain." |
+| **4. Re-hook** | As one question closes, open the next | The egg is safe. Then the lever is pulled again |
+
+Then go round again. A film of 10 to 20 seconds needs one loop. A longer one runs several in a row, with a new question about every 15 to 20 seconds (target).
+
+### How to use it in an "In this town" story
+
+1. **The town's rule touches the narrator by line two or three.** Say what they want or could lose straight after the rule, not halfway through.
+2. **Add a deadline:** tonight, before the bell, one boat left.
+3. **Build the head fake from the rule.** Viewers think they understand it, then it works in a way they missed. It must still be fair: looking back, the clues were there.
+4. **Join scenes with a new problem,** not just the next thing that happened.
+5. **Answer the main question at the end,** then open at most one small new one. Leaving everything unanswered feels like a cheat.
+
+### Write these five lines before the script
+
+- **Who and what they could lose:**
+- **Why it matters now:**
+- **The question viewers will ask:**
+- **What they will expect, and what happens instead:**
+- **The last question left open, if any:**
+
+If one can't be filled in, fix the story first.
+
+### Saved scripts written before this rule
+
+Check each one against the four steps before making it. If a step is missing or comes late, show the user the gap and a suggested line, and wait for their answer. Never change the story or the words without asking. Films already made stay as they are.
+
+Adapted from [a reel on storytelling](https://www.instagram.com/p/Dgh0T2_KxNa/) by many.talks.biz, plus our own fixes for "In this town". The loop is a useful writing habit, not proven science.
+
 ## 1. Match the pacing to the scene
 
 | | Quick cuts | Long moving shot |
@@ -147,6 +184,15 @@ Soul Crystal does this. Most of Red and Blue looks sharp. Use it for moody or em
 - Keep them under the voice, or place them in a pause (section 9).
 - They come on top of our small jokes and character reaction sounds, which stay.
 
+## Check the script before planning shots (required)
+
+- [ ] By line two or three, we know who to root for and what they could lose
+- [ ] There is a reason it matters now
+- [ ] Viewers will ask a clear question early on
+- [ ] At least one moment goes against what they expect, and it is fair
+- [ ] Every answer before the ending leads into a new question
+- [ ] The main question is answered by the end
+
 ## Check before the final render
 
 - [ ] Each scene uses the pacing that suits it, and quick-cut scenes speed up towards the climax
@@ -165,6 +211,6 @@ Soul Crystal does this. Most of Red and Blue looks sharp. Use it for moody or em
 
 ## When this disagrees with something else
 
-What the user asks for comes first, then the reel's own script file. Never change a script's words to fit this guide without asking. The voice, music and loudness stay as set in [AUDIO-SPECS.md](AUDIO-SPECS.md), apart from the small music rise in a quiet ending.
+What the user asks for comes first, then the reel's own script file. The story loop is required for every reel, but when a saved script misses a step, ask the user instead of rewriting it. Never change a script's words to fit this guide without asking. The voice, music and loudness stay as set in [AUDIO-SPECS.md](AUDIO-SPECS.md), apart from the small music rise in a quiet ending.
 
 The sounds in section 12 are what an audio tool most likely heard in Archmage, matched to the story. They are good guesses, not certain. In the other two reels, effects could not be cleanly separated from the music.
