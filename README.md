@@ -12,9 +12,10 @@ Open the folder in Claude Code. It loads `CLAUDE.md` and everything in `.claude/
 
 To use the skills in every project, copy the folders from `.claude/skills/` into `~/.claude/skills/` (on Windows, `%USERPROFILE%\.claude\skills\`).
 
-Two parts need one more step:
+Three parts need one more step:
 
 - **Town Story Engine:** the skill here only points to the toolkit. Download it into this folder: `git clone https://github.com/CocajolaOffical/town-story-engine`
+- **Quality kit:** needs the Town Story Engine in place first, then follow "Set up" in [its guide](quality-kit/QUALITY-GUIDE.md). Ask Claude to read that guide before it builds a Blender reel.
 - **Reverse Animation:** `/reverseanimation` and `/readyanimation` need installing. Follow [reverse-animation/README.md](reverse-animation/README.md).
 
 You also need Blender or Roblox Studio connected to Claude, depending on which one makes the reel.
@@ -26,6 +27,7 @@ You also need Blender or Roblox Studio connected to Claude, depending on which o
 | [CLAUDE.md](CLAUDE.md) | Rules Claude follows for every reel, and which skills to load |
 | [REEL-STYLE-GUIDE.md](REEL-STYLE-GUIDE.md) | Pacing, reactions, captions, hits, endings |
 | [AUDIO-SPECS.md](AUDIO-SPECS.md) | Narrator voices, music and loudness |
+| [quality-kit/QUALITY-GUIDE.md](quality-kit/QUALITY-GUIDE.md) | Making Blender reels look as good on any computer: faces, buildings, clothes, light. Includes the tools and reference pictures |
 
 ## Skills
 

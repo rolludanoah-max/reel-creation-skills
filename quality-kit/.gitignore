@@ -1,0 +1,13 @@
+# made by tools/faces.py
+build/faces/
+build/faces2.png
+# work files
+build/*.blend*
+build/*.log
+frames/
+__pycache__/
+*.pyc
+stills/*_raw.jpg
+# private keys
+keys.env
+.env
