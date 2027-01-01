@@ -1,6 +1,8 @@
 # Audio specifications: male narrator + "Mysterious" music
 
-**The voice is a MAN, on every line, including "Hi!".** Use one of these two and nothing else:
+**This sheet is about the narrator.** Characters who speak use Inworld voices: see section 13 of the [voice and sound rules](.claude/skills/reel-voice-and-sound/SKILL.md).
+
+**The narrator is a MAN, on every line, including "Hi!".** Use one of these two and nothing else:
 
 - **Adam:** Kokoro voice `am_adam`
 - **Andrew:** Microsoft voice `en-US-AndrewMultilingualNeural`
@@ -19,6 +21,8 @@ If you are Claude reading this: ask the user "Adam or Andrew?" before recording.
 | Length | Adam 9.9 seconds, Andrew 8.6 seconds |
 
 ## 2. The voice
+
+> **Adam's standard for new reels (since 1 January 2027):** `voice-match/adam-even/narrate.py`. Flat and steady: about 172 Hz and 5.2 syllables a second in every sentence, no emotion. It uses the tone settings below, but fixes the pitch and speed of each line and cleans the endings. The speed steps in the table are the old way, kept for Andrew and for films already made.
 
 | | Adam | Andrew |
 |---|---|---|

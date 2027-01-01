@@ -13,10 +13,23 @@ description: Video specs for "In this town" reels - size, frame rate, file type,
 |---|---|
 | Shape and size | vertical 9:16, 1080 x 1920 |
 | File | MP4, H.264 video |
-| Frame rate | 30 fps in all our films so far. The Snx style tools use 60. Keep one rate for the whole film, and use the matching frame counts for impact frames (section 3) |
+| Frame rate | **30 fps with motion blur.** The user chose this on 31 December 2026 after comparing it with plain 30 and with 60. It also replaces the 60 fps in the Snx style tools. Use the 30 fps frame counts for impact frames (section 3) |
 | Sound | AAC, 192 kbps, 48,000 Hz, stereo |
 | Loudness | -14 LUFS overall, limiter at -1.5 dBFS, as in [AUDIO-SPECS.md](../../../AUDIO-SPECS.md) |
 | Length | about 80 seconds is a good aim for a full story. Question any script well over 90 seconds, and let the user decide |
+
+## Motion blur
+
+Fast limbs, flying people and camera swings smear. Slow moments stay sharp by themselves.
+
+- **Blender:** `scene.render.use_motion_blur = True` and `scene.render.motion_blur_shutter = 0.5`. It is off unless you turn it on, and our earlier film tools leave it off.
+- **Keep starbursts and rings sharp.** Blender blurs everything at once, so draw them separately: render the film with blur and without them, then render only them without blur on a see-through background, with everything else set to `is_holdout`, and lay them on top. `fx_pass` in `animation-tests/dummies.py` does this.
+- **Impact frames, captions and pop-up words** are never blurred. Add them after the blurred film.
+- **At a cut,** nothing may smear from one shot into the next. Look at the first and last frame of each fast shot.
+- **Time:** allow roughly a third more for rendering.
+- **Roblox Studio** has no setting like this for moving characters. When Studio draws the pictures, tell the user and agree on what to do before rendering.
+
+Films already made stay as they are.
 
 ## Easy to see on a phone
 
@@ -45,5 +58,6 @@ Choose one style per film and keep it from start to end.
 ## Check before the final render: video
 
 - [ ] Size, frame rate, sound and loudness match the table above
+- [ ] Fast movement has motion blur, and starbursts, rings, impact frames and captions are sharp
 - [ ] The main face is easy to see at 200 pixels wide
 - [ ] One caption style all the way through, with at most one coloured word at a time

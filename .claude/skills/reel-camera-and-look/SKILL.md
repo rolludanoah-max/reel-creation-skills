@@ -1,6 +1,6 @@
 ---
 name: reel-camera-and-look
-description: Camera, pacing and colour rules for "In this town" reels - quick cuts or long moving shots, the fast pull-back opening, colours for each side, world colour changes and soft backgrounds. Use for every reel, when writing the script and when producing the film, together with the other four reel skills.
+description: Camera, pacing and colour rules for "In this town" reels - quick cuts or long moving shots, the fast pull-back opening, colours for each side, world colour changes, soft backgrounds, and how to build a rich world and characters from simple shapes. Use for every reel, when writing the script and when producing the film, together with the other four reel skills.
 ---
 
 # Camera, pacing and look
@@ -59,9 +59,30 @@ Soul Crystal does this. Most of Red and Blue looks sharp. Use it for moody or em
 - Something opens or bursts as the camera moves: wings, doors, dust, a crowd.
 - It is one good opening, not the only one. Don't use it on every reel.
 
+## 15. Build a rich world from simple shapes
+
+Smooth, rounded people in a world of colour blocks. The eye goes to the people first. From Celestial Beast, then tried in our own style: [the approved test picture](../../../look-tests/sam-school.jpg).
+
+**Which films:** the whole look belongs to the series **Nobody** ([its style sheet](../../../reel-ideas/general/nobody/LOOK.md)). For other films it is a choice, so ask the user first. A series keeps one look from start to end.
+
+1. **Patchwork surfaces.** Each wall, floor, roof, door and lawn uses 4 or 5 close shades of one colour in random squares. Close shades only: from far away it must still read as one colour. Squares of about 0.3 to 0.6 studs near the camera, much bigger on mountains. Add brick or tile lines on top where they fit.
+2. **Round edges.** People, clothes and things they hold have soft, wide edges. Buildings get only a small one, so the people look softer than the world.
+3. **Raised clothes.** At least three real pieces on each main character, such as lapels, cuffs, a belt, a bag or shoulder armour, never only painted on. Give each one a **different outline**, one set of colours and one odd little detail. Nothing hides the legs. Crowds can be simple.
+4. **One accent colour for the whole world,** on edges, trim, lamps, signs and badges. It ties every place together. Keep it different from the colour of anybody's power, or make it duller while that power is on screen.
+5. **One oversized feature** on each important building or creature, easy to know from its outline alone. Make important doors and towers far too big for the people.
+6. **Depth in layers:** person, street, big building, then pale mountains fading into haze. Warm windows and lamps against blue shade.
+
+Keep our simple round eyes and our jokes. Don't copy that reel's anime eyes, beasts, characters or places.
+
+**Tools (Blender):** `look-tests/look.py` has `patch()` for surfaces, `rb()` for round shapes, `student()` for a dressed person and `GOLD()` for the accent. `look-tests/sam_school.py` is a full example. Copy them into the film's own folder.
+- **Anything that moves needs `patch(..., moves=True)`.** Otherwise the squares slide over it as it walks.
+- In Roblox Studio these tools don't work. Follow the same rules with textures and parts.
+- The [quality guide](../../../quality-kit/QUALITY-GUIDE.md) still applies. This adds to it.
+
 ## Check before the final render: camera and look
 
 - [ ] Each scene uses the pacing that suits it, and quick-cut scenes speed up towards the climax
 - [ ] If the world changes colour, it changes on a word and faces stay readable
 - [ ] If the story has sides, each one keeps its own colour
 - [ ] Any blurred background is still recognisable
+- [ ] If the film uses the look in section 15: patchwork stays calm from far away and sticks to moving things, each main character has three raised pieces and their own outline, and there is one accent colour

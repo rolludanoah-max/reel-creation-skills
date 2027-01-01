@@ -22,6 +22,20 @@ After they answer, load these with the Skill tool before starting:
 - `roblox-short` uses neither Studio nor Blender. Use it only when the user names it.
 - Changes to a reel that already exists stay in the tool that made it: don't ask again.
 
+## When the user says "finalize": make the export package
+
+When the user asks to finalize a reel ("finalize", "finalize Nobody part 2", "export it"), make its upload package on the Desktop, without asking them to do anything:
+
+1. **Pick the final version:** the one the user approved last, not simply the newest file. If that isn't clear, or they only said "finalize" and more than one reel could be meant, ask which one.
+2. **Check it** against the final checks in the five reel skills. If something is wrong, tell the user before exporting.
+3. **Thumbnail:** every package has one, 1080 x 1920, with the series title and a part tag. If there is none, make it first, in the style of the series' other thumbnails, and show it to the user. It must not give away the ending or a secret. `finalize/thumbnail.py` puts the title on a picture.
+4. **Add or update the reel** in `finalize/reels.json`: series, part, final video, thumbnail and the pinned comment from its script.
+5. **Run** `python finalize/finalize.py ID`. It checks the files and copies them to `Desktop/Reels to upload/SERIES/PART/`. Running it again replaces that package with the new version.
+6. **Update the status** in `reel-ideas/README.md` and the reel's own file with the path of the final video.
+7. **Tell the user** where the package is and what is in it. Never upload or post it yourself.
+
+Originals stay in this folder: only copy, never move, rename or delete them.
+
 ## For every reel: all five reel skills
 
 Writing a script and producing a film both need **all five**, every time, not only the one that seems to fit. They load with this file:
@@ -32,6 +46,7 @@ Writing a script and producing a film both need **all five**, every time, not on
 - Voice and sound: @.claude/skills/reel-voice-and-sound/SKILL.md
 - Video specs and captions: @.claude/skills/reel-video-specs/SKILL.md
 - Narrator voices and music: @AUDIO-SPECS.md
+- Character voices (Inworld): the table in section 13 of `reel-voice-and-sound`. The narrator stays Adam or Andrew
 
 If the full text of any of these is not in front of you, read the file before going on. This includes subagents that write or build part of a reel: tell them to read all of these files.
 

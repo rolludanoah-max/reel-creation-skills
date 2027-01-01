@@ -25,11 +25,23 @@ You also need Blender or Roblox Studio connected to Claude, depending on which o
 | File | What it covers |
 |---|---|
 | [CLAUDE.md](CLAUDE.md) | Rules Claude follows for every reel, and which skills to load |
-| [REEL-STYLE-GUIDE.md](REEL-STYLE-GUIDE.md) | Pacing, reactions, captions, hits, endings |
+| [REEL-STYLE-GUIDE.md](REEL-STYLE-GUIDE.md) | Front page for the five reel skills: which rule is where |
 | [AUDIO-SPECS.md](AUDIO-SPECS.md) | Narrator voices, music and loudness |
 | [quality-kit/QUALITY-GUIDE.md](quality-kit/QUALITY-GUIDE.md) | Making Blender reels look as good on any computer: faces, buildings, clothes, light. Includes the tools and reference pictures |
 
 ## Skills
+
+The five reel skills hold our own rules. Claude reads all five for every reel:
+
+| Skill | Use |
+|---|---|
+| `reel-writing` | Story loop, the first 15 seconds, twists, endings, script check |
+| `reel-fights-and-animation` | Reactions, strikes, hits and impact frames |
+| `reel-camera-and-look` | Pacing, colour, and building a rich world |
+| `reel-voice-and-sound` | Narrator, character voices, pauses, deep sounds |
+| `reel-video-specs` | File settings, motion blur, captions |
+
+These help with building:
 
 | Skill | Use | Licence |
 |---|---|---|
@@ -43,7 +55,7 @@ You also need Blender or Roblox Studio connected to Claude, depending on which o
 | `game-asset-modeling` | Props | MIT |
 | `reverseanimation`, `readyanimation` (in `reverse-animation/`) | Learn a style from three videos, then animate a story in it | MIT |
 
-These skills were made by different people. Each one keeps its own licence file, which applies to that folder.
+The building skills were made by different people. Each one keeps its own licence file, which applies to that folder.
 
 ## Not included
 
@@ -52,3 +64,4 @@ The guides mention some things that are not in this repo:
 - the skills `video-to-roblox-mocap` and `roblox-short`
 - the reel scripts (`reel-ideas/`) and the finished films with their `tools/` folders
 - the voice and music files (`voice-match/`, `kokoro-voice/`, `music/`)
+- the test and export tools (`animation-tests/`, `look-tests/`, `finalize/`)
